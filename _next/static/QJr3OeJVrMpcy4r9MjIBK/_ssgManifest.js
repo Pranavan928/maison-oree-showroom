@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[destination]","\u002Fpiece\u002F[id]","\u002Fservice\u002F[page]","\u002Fshop\u002F[[...slug]]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
