@@ -1,5 +1,5 @@
-:HL["/maison-oree-showroom/_next/static/css/1841f1cdbcda92f0.css","style"]
+:HL["/maison-oree-showroom/_next/static/css/63ddec77a747ee8a.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"accessories","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"shop","h":96,"c":"$Q2"}]]
-0:{"b":"_zrcO4iCc0oKERAMApVMq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"230qMaGHlYwPHV0HaiIyj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
