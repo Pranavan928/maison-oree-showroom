@@ -1,31 +1,34 @@
 1:"$Sreact.fragment"
 2:I[7230,[],""]
 3:I[36,[],""]
-c:"static/chunks/832-c5f93ce48cb3051c.js"
-d:"static/chunks/app/piece/%5Bid%5D/page-9addf162b90474e2.js"
-e:I[3113,["832","$c","963","$d"],"default"]
-f:I[5095,[],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:"ViewportBoundary"
-14:I[5095,[],"$13"]
-15:"MetadataBoundary"
-16:I[5095,[],"$15"]
-17:I[9718,[],"IconMark"]
-:HL["/maison-oree-showroom/_next/static/css/052e11c8cf1c9fb0.css","style"]
+c:"static/chunks/b5b9d189-574ca37b8ed88cda.js"
+d:"static/chunks/6febca01-d8ac79fc93bbf5c8.js"
+e:"static/chunks/718-d22f44d59a65d8d6.js"
+f:"static/chunks/767-0f7572d867517d7e.js"
+10:"static/chunks/app/piece/%5Bid%5D/page-dd302372563d26e6.js"
+11:I[524,["875","$c","439","$d","718","$e","767","$f","963","$10"],"default"]
+12:I[5095,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[5095,[],"$16"]
+18:"MetadataBoundary"
+19:I[5095,[],"$18"]
+1a:I[9718,[],"IconMark"]
+:HL["/maison-oree-showroom/_next/static/css/d82030e25a7e9687.css","style"]
 5:X
 8:X
 8:C
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{"initialProduct":{"id":"shirt","name":"Poplin Studio Shirt","category":"Shirts","department":"Men","price":165,"colors":["#f2eee5","#777367","#332f34"],"collection":"Studio Essentials","designer":"Maison Orée Studio","stock":20,"sizes":["XS","S","M","L","XL","XXL"],"image":"/maison-oree-showroom/images/shirt.jpg","model":"","floor":1,"slot":5,"description":"A considered silhouette from the seasonal studio collection.","chart":[88,93,98,104,111,119]},"shop":"all"}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$5"}}]]
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"initialProduct":{"id":"shirt","name":"Poplin Studio Shirt","category":"Shirts","department":"Men","price":165,"colors":["#f2eee5","#777367","#332f34"],"collection":"Studio Essentials","designer":"Maison Orée Studio","stock":20,"sizes":["XS","S","M","L","XL","XXL"],"image":"/maison-oree-showroom/images/shirt.jpg","model":"","floor":1,"slot":5,"description":"A considered silhouette from the seasonal studio collection.","chart":[88,93,98,104,111,119]},"shop":"all"}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$5"}}]]
 9:[["children",{"s":{"n":"id","t":"d","k":"shirt","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@a","v":"$8","s":"$5"},"c":"$Qb"}]]
 6:[["children",{"s":"piece","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/maison-oree-showroom/_next/static/css/052e11c8cf1c9fb0.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Poplin Studio Shirt | Maison Orée"}],["$","meta","1",{"name":"description","content":"A considered silhouette from the seasonal studio collection."}],["$","meta","2",{"property":"og:title","content":"Poplin Studio Shirt | Maison Orée"}],["$","meta","3",{"property":"og:description","content":"A considered silhouette from the seasonal studio collection."}],["$","meta","4",{"property":"og:image","content":"http://localhost:3000/maison-oree-showroom/images/shirt.jpg"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Poplin Studio Shirt | Maison Orée"}],["$","meta","7",{"name":"twitter:description","content":"A considered silhouette from the seasonal studio collection."}],["$","meta","8",{"name":"twitter:image","content":"http://localhost:3000/maison-oree-showroom/images/shirt.jpg"}],["$","link","9",{"rel":"icon","href":"/maison-oree-showroom/icon.svg?b5dba63388ee1239","type":"image/svg+xml","sizes":"any"}],["$","$L17","10",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$5"}},"a":"$@19","u":"$@1a","b":"wmE9N7p_jZL7tNIqhgV0B"}
-11:null
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/maison-oree-showroom/_next/static/css/d82030e25a7e9687.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Poplin Studio Shirt | Maison Orée"}],["$","meta","1",{"name":"description","content":"A considered silhouette from the seasonal studio collection."}],["$","meta","2",{"property":"og:title","content":"Poplin Studio Shirt | Maison Orée"}],["$","meta","3",{"property":"og:description","content":"A considered silhouette from the seasonal studio collection."}],["$","meta","4",{"property":"og:image","content":"http://localhost:3000/maison-oree-showroom/images/shirt.jpg"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Poplin Studio Shirt | Maison Orée"}],["$","meta","7",{"name":"twitter:description","content":"A considered silhouette from the seasonal studio collection."}],["$","meta","8",{"name":"twitter:image","content":"http://localhost:3000/maison-oree-showroom/images/shirt.jpg"}],["$","link","9",{"rel":"icon","href":"/maison-oree-showroom/icon.svg?b5dba63388ee1239","type":"image/svg+xml","sizes":"any"}],["$","$L1a","10",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$5"}},"a":"$@1c","u":"$@1d","b":"lbuLZ5vj20YU4Uwfhm9ok"}
+14:null
 5:300
-1a:true
+1d:true
 5:C
-19:0
+1c:0
 a:"$undefined"
 7:"$undefined"
 4:"$undefined"
-18:"$undefined"
-12:"$undefined"
+1b:"$undefined"
+15:"$undefined"
